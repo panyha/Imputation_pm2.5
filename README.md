@@ -97,11 +97,3 @@ Interpolation แม่นที่สุดเมื่อข้อมูลห
 
 - [Air4Thai](https://air4thai.pcd.go.th/) กรมควบคุมมลพิษ
 - ข้อมูล ก.ค.–ธ.ค. 2023: สำเนาไฟล์ Air4Thai จาก [kajonjack/ce-kmitl-capstone-project](https://github.com/kajonjack/ce-kmitl-capstone-project)
-
-## 👥 ผู้จัดทำ
-
-กลุ่มแปด
-
-- ชื่อ–นามสกุล
-- ชื่อ–นามสกุล
-- ชื่อ–นามสกุล
