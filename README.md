@@ -54,14 +54,8 @@ Interpolation แม่นที่สุดเมื่อข้อมูลห
 ```text
 .
 ├── README.md
-├── pm25_data_preparation.ipynb   # โน้ตบุ๊กหลัก
-├── pm2.52021.csv
-├── pm2.52022.csv
-├── pm2.52023_full.csv
-├── pm2.52024.csv
-└── images/
-    ├── missing_heatmap.png
-    └── imputation_error.png
+└── pm25_data_preparation.ipynb   # โน้ตบุ๊กหลัก
+
 ```
 
 เมื่อรันจบจะได้ไฟล์เพิ่ม
